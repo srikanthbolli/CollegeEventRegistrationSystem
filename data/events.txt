@@ -1,0 +1,2 @@
+1|hackathon|2026-12-15|Technical|50
+2|kabaddi|2026-10-10|Sports|50

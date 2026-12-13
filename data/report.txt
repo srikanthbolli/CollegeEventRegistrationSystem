@@ -1,0 +1,14 @@
+COLLEGE EVENT REGISTRATION REPORT
+--------------------------------
+EVENT COUNTS BY CATEGORY
+Technical: 1
+Cultural: 0
+Sports: 1
+Other: 0
+
+ACTIVE REGISTRATIONS PER EVENT
+hackathon (ID 1): 2
+kabaddi (ID 2): 0
+
+Distinct participating departments: 2
+Cancelled registrations: 0
